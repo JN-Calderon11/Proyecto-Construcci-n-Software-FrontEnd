@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Construcción del Software</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="home-style.css">
+</head>
+<body>  
+
+    <header class="main-header">    
+        <div class="header-title">Red Social - Proyecto</div>
+        <div class="user-profile">
+            <img src="https://i.pravatar.cc/150?img=3" alt="Perfil" class="profile-pic">
+        </div>
+    </header>
+
+    <main class="feed-container">
+        <h2 class="feed-label">NUEVO POST</h2>
+        
+        <div id="posts-list">
+            <div class="post-card">
+                <div class="post-header">
+                    <span class="author">Admin</span>
+                    <span class="time">10:00 AM</span>
+                </div>
+                <div class="post-content">Bienvenido al foro publico, publica tu primer Post.</div>
+                <button class="btn-reply" onclick="showReplyInput(this)">Responder</button>
+            </div>
+        </div>
+        
+        <div style="height: 100px;"></div>
+    </main>
+
+    <footer class="input-area">
+        <div class="input-wrapper">
+            <input type="text" id="main-input" placeholder="Escribe un nuevo post aquí..." autocomplete="off">
+            <button id="btn-send" onclick="sendMainPost()">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </div>
+    </footer>
+
+    <script src="logica.js"></script>
+</body>
+</html>

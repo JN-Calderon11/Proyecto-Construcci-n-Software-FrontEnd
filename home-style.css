@@ -1,0 +1,165 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #21334a;
+    padding-top: 70px;
+}
+
+/* Header Superior */
+.main-header {
+    background-color: #a6bbd8;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-title {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #1c1c1c;
+}
+
+.profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #21334a;
+}
+
+/* Feed Central */
+.feed-container {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+.feed-label {
+    margin-bottom: 20px;
+    color: #aad6da;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #a6bbd8;
+    padding-bottom: 5px;
+}
+
+/* Tarjetas de Post */
+.post-card {
+    background: white;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* Estilos para las RESPUESTAS*/
+.post-reply {
+    margin-left: 40px;
+    border-left: 3px solid #ddd;
+    background-color: #f9f9f9;
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #787c7e;
+    margin-bottom: 8px;
+}
+
+.author {
+    font-weight: bold;
+    color: #000;
+}
+
+.post-content {
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #1c1c1c;
+    margin-bottom: 10px;
+}
+
+.btn-reply {
+    background: none;
+    border: none;
+    color: #878a8c;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.8rem;
+    padding: 5px 0;
+}
+
+.btn-reply:hover {
+    color: #0079d3;
+    text-decoration: underline;
+}
+
+.input-area {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: white;
+    padding: 15px;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: center;
+}
+
+.input-wrapper {
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    gap: 10px;
+}
+
+input[type="text"] {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+#btn-send {
+    background-color: #0079d3;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+#btn-send:hover {
+    background-color: #005fa3;
+}
+
+.reply-input-box {
+    margin-top: 10px;
+    display: flex;
+    gap: 5px;
+}
+.reply-input-box input {
+    font-size: 0.9rem;
+    padding: 5px 10px;
+}

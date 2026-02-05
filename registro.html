@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="register-container">
+    <h2>Crear una cuenta</h2>
+
+    <form id="registerForm" action="index.html" method="get" > 
+      <div id="registerMessage" class="form-message" style="display:none;"></div>
+
+      <div class="name-fields">
+        <input name = "firstName" type="text" id="firstName" placeholder="Nombre" required>
+        <input name = "lastname" type="text" id="lastName"  placeholder="Apellido" required>
+      </div>
+      <input name = "email" type="email" id="email" placeholder="Correo electrónico" required>
+      <input name = "password" type="password" id="password" placeholder="Contraseña nueva" required>
+      <input type = "date" name = "date">
+      <a href="index.html" class="register-btn">Registrarse</a>
+
+      
+      
+    </form>
+  </div>
+
+  
+  <script src="service.js"></script>
+</body>
+</html>
